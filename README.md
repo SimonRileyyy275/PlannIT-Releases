@@ -9,8 +9,8 @@ Group travel planning, live maps, real-time group chat, LiveKit voice rooms, exp
 - **[Download PlannIT v1.0.0 APK](https://github.com/SimonRileyyy275/PlannIT-Releases/releases/latest/download/PlannIT-v1.0.0.apk)**
 - **Package Name:** `com.plannit.travel`
 - **Minimum Android:** Android 8.0 (API 26)
-- **File Size:** 48,776,345 bytes (~46.52 MB)
-- **SHA-256:** `B77A40527B7BA5F595D9BC33203D5AF970BEE9612971D1D08C832673E0FC3714`
+- **File Size:** 48,781,413 bytes (~46.52 MB)
+- **SHA-256:** `5A6FC229939A811393EA0D0D2E19D68CFA30A6E6AF82FBA16E9C595B71AFE2CF`
 
 ## Highlights
 - **4 Appearance Modes:** Dark, Light, Liquid Glass, OLED Black
