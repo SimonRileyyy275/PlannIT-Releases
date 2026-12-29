@@ -10,9 +10,10 @@ Group travel planning, live maps, real-time group chat, LiveKit voice rooms, exp
 - **Package Name:** `com.plannit.travel`
 - **Minimum Android:** Android 8.0 (API 26)
 - **File Size:** 48,781,413 bytes (~46.52 MB)
-- **SHA-256:** `2B5CC2F919B28925F4E4484D1AF6BFF2CEB67BC5B67BD4C4D908AD5F0D61A05D`
+- **SHA-256:** `12A5013E1DD6A9C2C559EAF9B110C1EE11B6663C2D19509CC05828AC0597A0AE`
 
 ## Highlights
+- **Authentication:** Email sign-up/login and Google Sign-In, with new profiles set to **Everyone** visibility by default
 - **4 Appearance Modes:** Dark, Light, Liquid Glass, OLED Black
 - **16 Paired Color Palettes:** 8 Classic Palettes + 8 60FPS Animated Worlds
 - **Travel Groups & Trips:** Polls, itineraries, checklists, live location sharing, chat & voice calls
